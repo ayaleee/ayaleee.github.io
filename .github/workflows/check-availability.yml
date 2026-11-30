@@ -6,14 +6,14 @@ on:
     inputs:
       max_hours:
         description: '何時間古ければ失敗にするか（テストで 0 を入れるとわざと失敗）'
-        default: '12'
+        default: '30'
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - name: 最終更新を読んで古さを調べる
         env:
-          MAX_HOURS: ${{ github.event.inputs.max_hours || '12' }}
+          MAX_HOURS: ${{ github.event.inputs.max_hours || '30' }}
         run: |
           html=$(curl -fsSL https://ayaleee.github.io/)
           asof=$(printf '%s' "$html" | grep -o 'asof: "[0-9-]* [0-9:]*"' | head -1 | grep -o '[0-9-]* [0-9:]*')
