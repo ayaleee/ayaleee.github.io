@@ -185,8 +185,8 @@ footer{font-size:11px;color:var(--muted);line-height:1.8;border-top:1px solid va
     <span class="sec-en">How to book</span>
     <h2 data-i="howH">ご予約のしかた</h2>
     <div class="price"><span data-i="trial">体験レッスン 60分</span><b>¥5,000</b></div>
-    <div class="price2" data-i="againP">2回目からは回数券がお得（10回券で1回 ¥6,710）</div>
-    <div class="price2" data-i="semiP">中目黒は2名のセミプライベートも（1人 ¥6,600・体験券なし）</div>
+    <div class="price2" data-i="againP">2回目からは回数券がお得（10回券で1回 ¥6,600・入会金別）</div>
+    <div class="price2" data-i="semiP">中目黒は2名のセミプライベートも（1人 ¥5,500・体験券なし・入会金別）</div>
     <p class="one" data-i="howOne">上の空き時間をタップすると、そこから申し込めます。</p>
     <p class="note2" data-i="note2"></p>
     <div class="links">
@@ -292,24 +292,25 @@ const T = {
     s1:"上の空き時間をタップして、時間とメニューを選び「LINE で申し込む」を押してください。送る文は自動で入ります。",
     s2:"hacomono で<b>ご希望の店舗（代官山・中目黒）を選んで</b>チケットを購入してください。先に買っておくと、すぐに確定できます。",
     s3:"Ayalee から「ご予約確定」の LINE が届いたら完了です。", note2:"", ig:"",
-    semiP:"中目黒は2名のセミプライベートも（1人 ¥6,600・体験券なし）",
+    semiP:"中目黒は2名のセミプライベートも（1人 ¥5,500・体験券なし・入会金別）",
     stale:(m,d)=>`空き情報が古くなっています（${m}/${d} 時点）。表示とちがうことがあるので、LINE でお問い合わせください。`,
     alt:"第2希望（あれば）", altNone:"なし", altKey:"第2希望",
     reqH:"この時間で申し込む", reqT:"開始時間", reqM:"メニュー", reqP:"チケットはもう買いました",
-    mTrial:"体験レッスン（プライベート）¥5,000", mSemi:"セミプライベート（2名）1人 ¥6,600・体験券なし",
+    mTrial:"体験レッスン（プライベート）¥5,000", mSemi:"セミプライベート（2名）1人 ¥5,500・体験券なし・入会金別",
     tkTrial:"チケットは「プライベートレッスン体験1回券」です。", tkSemi:"はじめての方もセミプライベート券です。お連れの方も会員登録・購入をお願いします。",
     reqLine:"LINE で申し込む", reqCopy:"文をコピー",
     st1:"① チケットを買う", st2:"② LINE で申し込む", keep:"レッスンの24時間前までにご連絡いただければ、キャンセル・日時変更でもチケットは消化されず、次回に使えます。", buyNow:"チケットを買う（hacomono）",
     pathPre:"ログインして、", tokyo:"東京都", shopTd:"STUDIO TOU 代官山店", shopTn:"STUDIO TOU 中目黒店",
-    tTrial:"プライベートレッスン体験1回券 ¥5,000", tSemi:"セミプライベートレッスン1回券(入会金あり) ¥6,600",
+    tTrial:"プライベートレッスン体験1回券 ¥5,000", tSemi:"セミプライベートレッスン1回券",
     noNom:"「指名料」が付いていないものを選んでください。", newMem:"はじめての方は先に", reg:"会員登録", guide:"買い方の画像", reqCopyNote:"LINE が開かないときは、文をコピーして LINE（@277rgyhl）に送ってください。",
     who:"ご利用", first:"はじめて", again:"2回目以降",
     nameL:"お名前（フルネーム）", nameP:"例：山田 花子", name2L:"もう1人のお名前", tkL:"チケット",
-    mPriv:"プライベートレッスン", k10:"10回券 ¥67,100（1回 ¥6,710）おすすめ", k5:"5回券 ¥39,600（1回 ¥7,920）", k1:"1回券 ¥9,900", kHave:"回数券を持っている（買わなくてOK）", haveMsg:"持っている回数券を使う",
-    tP10:"プライベートレッスン10回券(入会金あり) ¥67,100", tP5:"プライベートレッスン5回券(入会金あり) ¥39,600", tP1:"プライベートレッスン1回券(入会金あり) ¥9,900",
+    mPriv:"プライベートレッスン", k10:"10回券 ¥66,000（1回 ¥6,600）おすすめ", k5:"5回券 ¥38,500（1回 ¥7,700）", k1:"1回券 ¥8,800", kHave:"回数券を持っている（買わなくてOK）", haveMsg:"持っている回数券を使う",
+    tP10:"プライベートレッスン10回券", tP5:"プライベートレッスン5回券", tP1:"プライベートレッスン1回券",
+    feeL:"回数券・セミプライベート券の購入は", feePick:"選んでください", feeNew:"はじめて（体験のあと）", feeRep:"2回目以降", feeNoteNew:"「入会金あり」の券を選んでください。入会金 ¥1,100 が加わります（最初の1回だけ）。", feeNoteRep:"「入会金なし」の券を選んでください。", feeNoteNone:"入会金は最初の1回だけです。上の欄を選ぶと、券の名前と金額が出ます。",
     haveNote:"新しく買う必要はありません。そのまま ② へ進んでください。", trialOnce:"体験はお一人1回だけです。2回目からは回数券がお得です。",
     firstGuide:"まず hacomono の会員登録をしてから、チケットを購入してください。", regBtn:"会員登録する",
-    againP:"2回目からは回数券がお得（10回券で1回 ¥6,710）",
+    againP:"2回目からは回数券がお得（10回券で1回 ¥6,600・入会金別）",
     msg:o=>`【予約希望】${o.name||o.name2?`\nお名前：${[o.name,o.name2].filter(Boolean).join("、")}`:""}\nご利用：${o.who}\n店舗：${o.st}\n日時：${o.dt}${o.alt?`\n第2希望：${o.alt}`:""}\nメニュー：${o.menu}\nチケット：${o.ticket}${o.paid?`（${o.paid}）`:""}`,
     paidY:"購入済み", paidN:"これから購入", paidH:"持っている回数券",
     bookLine:"LINE で予約する", buy:"チケットを買う", copy:"コピー", copied:"コピーしました",
@@ -333,24 +334,25 @@ const T = {
     s2:"Buy a ticket on hacomono. <b>Be sure to choose your studio (Daikanyama or Nakameguro).</b> If you buy it first, I can confirm right away.",
     s3:"When you get “Your booking is confirmed” from me on LINE, you’re all set.",
     note2:"No LINE? DM me on Instagram (@ayaka_leee). The ticket site is in Japanese — just ask if you get stuck.", ig:"DM on Instagram",
-    semiP:"Semi-private for 2 at Nakameguro (¥6,600 each, no trial)",
+    semiP:"Semi-private for 2 at Nakameguro (¥5,500 each, no trial, joining fee extra)",
     stale:(m,d)=>`This availability is out of date (as of ${m}/${d}). Times may have changed — please ask on LINE.`,
     alt:"Second choice (optional)", altNone:"None", altKey:"2nd choice",
     reqH:"Request this time", reqT:"Start time", reqM:"Menu", reqP:"I’ve already bought the ticket",
-    mTrial:"Trial private lesson ¥5,000", mSemi:"Semi-private for 2, ¥6,600 per person (no trial)",
+    mTrial:"Trial private lesson ¥5,000", mSemi:"Semi-private for 2, ¥5,500 per person (no trial, joining fee extra)",
     tkTrial:"The ticket is “プライベートレッスン体験1回券” (private trial).", tkSemi:"First-timers also use the semi-private ticket. Your partner needs to sign up and buy one too.",
     reqLine:"Request on LINE", reqCopy:"Copy message",
     st1:"① Buy a ticket", st2:"② Request on LINE", keep:"If you let me know at least 24 hours before the lesson, you can cancel or change the date and your ticket stays for next time.", buyNow:"Buy a ticket (hacomono)",
     pathPre:"Log in, then tap: ", tokyo:"東京都", shopTd:"STUDIO TOU 代官山店", shopTn:"STUDIO TOU 中目黒店",
-    tTrial:"プライベートレッスン体験1回券 ¥5,000", tSemi:"セミプライベートレッスン1回券(入会金あり) ¥6,600",
+    tTrial:"プライベートレッスン体験1回券 ¥5,000", tSemi:"セミプライベートレッスン1回券",
     noNom:"Choose the one without “指名料” (nomination fee).", newMem:"First time? Please", reg:"sign up", guide:"Picture guide", reqCopyNote:"If LINE doesn’t open, copy the message and send it to LINE (@277rgyhl) or Instagram DM.",
     who:"Visit", first:"First time", again:"Been before",
     nameL:"Your full name", nameP:"e.g. Hanako Yamada", name2L:"Second person’s name", tkL:"Ticket",
-    mPriv:"Private lesson", k10:"10-lesson pass ¥67,100 (¥6,710 each) recommended", k5:"5-lesson pass ¥39,600 (¥7,920 each)", k1:"Single ¥9,900", kHave:"I already have a pass (no need to buy)", haveMsg:"using my pass",
-    tP10:"プライベートレッスン10回券(入会金あり) ¥67,100", tP5:"プライベートレッスン5回券(入会金あり) ¥39,600", tP1:"プライベートレッスン1回券(入会金あり) ¥9,900",
+    mPriv:"Private lesson", k10:"10-lesson pass ¥66,000 (¥6,600 each) recommended", k5:"5-lesson pass ¥38,500 (¥7,700 each)", k1:"Single ¥8,800", kHave:"I already have a pass (no need to buy)", haveMsg:"using my pass",
+    tP10:"プライベートレッスン10回券", tP5:"プライベートレッスン5回券", tP1:"プライベートレッスン1回券",
+    feeL:"Is this your first pass or semi-private ticket?", feePick:"Please choose", feeNew:"Yes, my first (after the trial)", feeRep:"No, I have bought one before", feeNoteNew:"Choose the ticket marked 「入会金あり」 (with joining fee). It adds the one-time ¥1,100 joining fee.", feeNoteRep:"Choose the ticket marked 「入会金なし」 (no joining fee).", feeNoteNone:"The joining fee is paid only once. Choose above to see the ticket name and price.",
     haveNote:"No need to buy anything. Go straight to ②.", trialOnce:"The trial is once per person. From your 2nd visit, a pass is the best value.",
     firstGuide:"First sign up on hacomono, then buy the ticket.", regBtn:"Sign up",
-    againP:"From your 2nd visit, passes are the best value (10-lesson pass: ¥6,710 each)",
+    againP:"From your 2nd visit, passes are the best value (10-lesson pass: ¥6,600 each, plus the one-time joining fee)",
     msg:o=>`[Booking request]${o.name||o.name2?`\nName: ${[o.name,o.name2].filter(Boolean).join(", ")}`:""}\nVisit: ${o.who}\nStudio: ${o.st}\nDate: ${o.dt}${o.alt?`\n2nd choice: ${o.alt}`:""}\nMenu: ${o.menu}\nTicket: ${o.ticket}${o.paid?` (${o.paid})`:""}`,
     paidY:"bought", paidN:"buying now", paidH:"pass I have",
     bookLine:"Book on LINE", buy:"Buy a ticket", copy:"Copy", copied:"Copied",
@@ -374,24 +376,25 @@ const T = {
     s2:"请在 hacomono 上<b>选择您希望的店铺（代官山或中目黑）</b>并购买课程券。先购买的话可以马上确定。",
     s3:"收到 Ayalee 发来的「预约确定」LINE 就完成了。",
     note2:"没有 LINE 的话，可以在 Instagram（@ayaka_leee）私信我。购票页面是日文的，有不明白的地方随时问我。", ig:"Instagram 私信",
-    semiP:"中目黑店也有 2 人小班私教（每人 ¥6,600・无体验券）",
+    semiP:"中目黑店也有 2 人小班私教（每人 ¥5,500・无体验券・入会费另计）",
     stale:(m,d)=>`空位信息已过时（${m}/${d} 时点），可能与实际不同，请通过 LINE 咨询。`,
     alt:"第二希望（可选）", altNone:"无", altKey:"第二希望／第2希望",
     reqH:"申请这个时间", reqT:"开始时间", reqM:"课程", reqP:"我已经购买了课程券",
-    mTrial:"体验课（私教）¥5,000", mSemi:"小班私教（2人）每人 ¥6,600・无体验券",
+    mTrial:"体验课（私教）¥5,000", mSemi:"小班私教（2人）每人 ¥5,500・无体验券・入会费另计",
     tkTrial:"课程券是「プライベートレッスン体験1回券」（私教体验）。", tkSemi:"第一次也使用小班私教券。同行的朋友也请注册会员并购买。",
     reqLine:"通过 LINE 申请", reqCopy:"复制内容",
     st1:"① 购买课程券", st2:"② 通过 LINE 申请", keep:"课程开始 24 小时前联系，取消或改期都不会消耗课程券，可下次使用。", buyNow:"购买课程券（hacomono）",
     pathPre:"登录后依次点击：", tokyo:"東京都", shopTd:"STUDIO TOU 代官山店", shopTn:"STUDIO TOU 中目黒店",
-    tTrial:"プライベートレッスン体験1回券 ¥5,000", tSemi:"セミプライベートレッスン1回券(入会金あり) ¥6,600",
+    tTrial:"プライベートレッスン体験1回券 ¥5,000", tSemi:"セミプライベートレッスン1回券",
     noNom:"请选择没有「指名料」（指名费）的那一个。", newMem:"第一次的话请先", reg:"注册会员", guide:"购买方法图解", reqCopyNote:"如果 LINE 打不开，请复制内容发送到 LINE（@277rgyhl）或 Instagram 私信。",
     who:"上课次数", first:"第一次", again:"第二次以后",
     nameL:"姓名（全名）", nameP:"例：王 小美", name2L:"另一位的姓名", tkL:"课程券",
-    mPriv:"私教课", k10:"10次券 ¥67,100（每次 ¥6,710）推荐", k5:"5次券 ¥39,600（每次 ¥7,920）", k1:"单次券 ¥9,900", kHave:"已有次数券（不用再买）", haveMsg:"使用已有的次数券（持っている回数券）",
-    tP10:"プライベートレッスン10回券(入会金あり) ¥67,100", tP5:"プライベートレッスン5回券(入会金あり) ¥39,600", tP1:"プライベートレッスン1回券(入会金あり) ¥9,900",
+    mPriv:"私教课", k10:"10次券 ¥66,000（每次 ¥6,600）推荐", k5:"5次券 ¥38,500（每次 ¥7,700）", k1:"单次券 ¥8,800", kHave:"已有次数券（不用再买）", haveMsg:"使用已有的次数券（持っている回数券）",
+    tP10:"プライベートレッスン10回券", tP5:"プライベートレッスン5回券", tP1:"プライベートレッスン1回券",
+    feeL:"这次购买次数券／小班券是", feePick:"请选择", feeNew:"第一次（体验课之后）", feeRep:"以前买过", feeNoteNew:"请选择带「入会金あり」的券。需另加入会费 ¥1,100（仅第一次）。", feeNoteRep:"请选择带「入会金なし」的券。", feeNoteNone:"入会费只需支付一次。在上面选择后，会显示券的名称和价格。",
     haveNote:"不需要再购买，直接进行 ②。", trialOnce:"体验课每人只能上 1 次。从第二次开始买次数券更划算。",
     firstGuide:"请先在 hacomono 注册会员，然后购买课程券。", regBtn:"注册会员",
-    againP:"从第二次开始，次数券更划算（10次券每次 ¥6,710）",
+    againP:"从第二次开始，次数券更划算（10次券每次 ¥6,600，入会费另计）",
     msg:o=>`【预约申请／予約希望】${o.name||o.name2?`\n姓名：${[o.name,o.name2].filter(Boolean).join("、")}`:""}\n次数／ご利用：${o.who}\n店铺：${o.st}\n日期：${o.dt}${o.alt?`\n第二希望／第2希望：${o.alt}`:""}\n课程：${o.menu}\n课程券：${o.ticket}${o.paid?`（${o.paid}）`:""}`,
     paidY:"已购买（購入済み）", paidN:"马上购买（これから購入）", paidH:"已有次数券（持っている回数券）",
     bookLine:"通过 LINE 预约", buy:"购买课程券", copy:"复制", copied:"已复制",
@@ -509,6 +512,7 @@ function reqHTML(x){
     <label id="rq-n2w" hidden>${t.name2L}<input type="text" id="rq-n2" placeholder="${t.nameP}"></label>
     <label>${t.alt}<div class="alt"><select id="rq-ad"></select><select id="rq-at"></select></div></label>
     <label id="rq-kw" hidden>${t.tkL}<select id="rq-k"><option value="have">${t.kHave}</option><option value="10">${t.k10}</option><option value="5">${t.k5}</option><option value="1">${t.k1}</option></select></label>
+    <label id="rq-fw" hidden>${t.feeL}<select id="rq-f"><option value="">${t.feePick}</option><option value="new">${t.feeNew}</option><option value="rep">${t.feeRep}</option></select></label>
     <div class="stp">
       <b>${t.st1}</b>
       <p class="rnote" id="rq-tk"></p>
@@ -565,8 +569,16 @@ function updateReq(){
   document.getElementById("rq-n").closest("label").hidden = !first;
   document.getElementById("rq-reg").hidden = !first;
   document.getElementById("rq-guide").hidden = !first;
-  const ticket = semi ? t.tSemi : first ? t.tTrial : ({"10":t.tP10,"5":t.tP5,"1":t.tP1}[k] || t.kHave);
-  document.getElementById("rq-tk").textContent = have ? t.haveNote : semi ? t.tkSemi : first ? t.trialOnce : "";
+  // 入会金は最初の1回だけ。hacomono は「入会金あり」「なし」が別の券（2026-12-14）
+  const askFee = !first && !have, fee = first ? "new" : document.getElementById("rq-f").value;
+  document.getElementById("rq-fw").hidden = !askFee;
+  const code = semi ? "semi" : k;
+  const price = {new:{"10":"¥67,100","5":"¥39,600","1":"¥9,900",semi:"¥6,600"}, rep:{"10":"¥66,000","5":"¥38,500","1":"¥8,800",semi:"¥5,500"}};
+  const suffix = fee ? `(入会金${fee === "new" ? "あり" : "なし"}) ${price[fee][code] || ""}` : "";
+  const base = semi ? t.tSemi : ({"10":t.tP10,"5":t.tP5,"1":t.tP1}[k]);
+  const ticket = !semi && first ? t.tTrial : base ? base + suffix : t.kHave;
+  const feeNote = askFee || (first && semi) ? (fee === "new" ? t.feeNoteNew : fee === "rep" ? t.feeNoteRep : t.feeNoteNone) : "";
+  document.getElementById("rq-tk").textContent = have ? t.haveNote : [semi ? t.tkSemi : first ? t.trialOnce : "", feeNote].filter(Boolean).join(" ");
   document.getElementById("rq-path").innerHTML = `<span>${store === "tn" ? t.shopTn : t.shopTd}</span> → <span>${ticket}</span><br>${t.noNom}`;
   const {m,d,w} = keyInfo(selected);
   const dt = lang === "en" ? `${t.wd[w]} ${m}/${d}, ${fmt(s)}–${fmt(s+LESSON)}` : `${m}/${d}（${WD[w]}）${fmt(s)}〜${fmt(s+LESSON)}`;
