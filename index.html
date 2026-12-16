@@ -168,8 +168,9 @@ footer{font-size:11px;color:var(--muted);line-height:1.8;border-top:1px solid va
     <span class="asof" id="asof"></span>
   </div>
   <div class="switch" id="days" role="group" aria-label="店舗" data-ia="storeLabel">
-    <button id="btn-td" type="button" aria-pressed="true">代官山</button>
+    <button id="btn-tp" type="button" aria-pressed="true">中目黒プライベート</button>
     <button id="btn-tn" type="button" aria-pressed="false">中目黒</button>
+    <button id="btn-td" type="button" aria-pressed="false">代官山</button>
   </div>
 
   <div class="strip" id="strip" role="group" aria-label="日付" data-ia="dateLabel"></div>
@@ -186,7 +187,8 @@ footer{font-size:11px;color:var(--muted);line-height:1.8;border-top:1px solid va
     <h2 data-i="howH">ご予約のしかた</h2>
     <div class="price"><span data-i="trial">体験レッスン 60分</span><b>¥5,000</b></div>
     <div class="price2" data-i="againP">2回目からは回数券がお得（10回券で1回 ¥6,600・入会金別）</div>
-    <div class="price2" data-i="semiP">中目黒は2名のセミプライベートも（1人 ¥5,500・体験券なし・入会金別）</div>
+    <div class="price2" data-i="privP">中目黒プライベート店はリフォーマー5台・キャデラック・チェアがそろっています（おすすめ）</div>
+    <div class="price2" data-i="semiP">中目黒グループ店は2名のセミプライベートも（1人 ¥5,500・体験券なし・入会金別）</div>
     <p class="one" data-i="howOne">上の空き時間をタップすると、そこから申し込めます。</p>
     <p class="note2" data-i="note2"></p>
     <div class="links">
@@ -195,8 +197,9 @@ footer{font-size:11px;color:var(--muted);line-height:1.8;border-top:1px solid va
     </div>
     <div class="lineid">LINE ID <code id="lid">@277rgyhl</code><button class="copy" id="copy" type="button" data-i="copy">コピー</button></div>
     <div class="maps">
+      <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9B%AE%E9%BB%92%E5%8C%BA%E9%9D%92%E8%91%89%E5%8F%B01%E4%B8%81%E7%9B%AE29+%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%BA%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E4%B8%AD%E7%9B%AE%E9%BB%92" target="_blank" rel="noopener" data-i="mapTp">中目黒プライベート店の地図（青葉台1丁目29 ライオンズマンション中目黒211）</a>
       <a href="https://maps.app.goo.gl/V2dvPmZdfdP8jn92A" target="_blank" rel="noopener" data-i="mapTd">代官山の地図</a>
-      <a href="https://maps.app.goo.gl/sWyjSUvocpDGJKE88" target="_blank" rel="noopener" data-i="mapTn">中目黒の地図</a>
+      <a href="https://maps.app.goo.gl/sWyjSUvocpDGJKE88" target="_blank" rel="noopener" data-i="mapTn">中目黒グループ店の地図</a>
     </div>
   </section>
 
@@ -227,6 +230,21 @@ const DATA = {
     "2026-12-26": ["09:00-10:00","10:00-11:00","12:00-13:00","13:00-14:00"],
     "2026-12-27": ["10:00-11:00","11:00-12:00","12:00-13:00","13:00-14:00","14:00-15:00","16:00-17:00","17:00-18:00"],
     "2026-12-28": ["07:30-08:30","13:00-14:00"]
+  },
+  tp: {
+    "2026-12-16": {"R4":["18:00-19:00"]},
+    "2026-12-17": {"R1":["12:00-13:00","18:00-19:00"],"R2":["12:00-13:00"],"R3":["13:00-14:00"]},
+    "2026-12-18": {},
+    "2026-12-19": {"R1":["19:00-20:00","20:00-21:00"]},
+    "2026-12-20": {"R2":["15:00-16:00"],"R3":["15:00-16:00"]},
+    "2026-12-21": {"R1":["08:00-09:00"]},
+    "2026-12-22": {"R1":["11:00-12:00","17:00-18:00"],"R2":["12:00-13:00","13:30-14:30"]},
+    "2026-12-23": {"R1":["11:30-12:30","17:00-18:00"],"R2":["10:00-11:00","11:00-12:00","12:00-13:00","15:00-16:00","18:00-19:00","19:00-20:00"],"R3":["16:00-17:00"]},
+    "2026-12-24": {},
+    "2026-12-25": {"R1":["11:00-12:00"],"R3":["10:00-11:00"]},
+    "2026-12-26": {"R1":["10:00-11:00","11:00-12:00","12:00-13:00","13:00-14:00","14:00-15:00","15:00-16:00","16:00-17:00"],"R3":["16:45-17:45"]},
+    "2026-12-27": {},
+    "2026-12-28": {"R1":["13:30-14:30"],"R5":["19:00-20:00"]}
   },
   tn: {
     "2026-12-15": {"GP1":["08:00-09:00","09:15-10:15","10:30-11:30","17:00-18:00","18:30-19:30","19:40-20:40"],"GP2":["08:00-09:00","09:15-10:15","10:30-11:30","12:00-13:00","18:30-19:30","19:40-20:40"],"GP3":["08:00-09:00","09:15-10:15","10:30-11:30","18:30-19:30","19:40-20:40"],"GP4":["08:00-09:00","09:15-10:15","10:30-11:30","18:30-19:30","19:40-20:40"],"GP5":["08:00-09:00","09:15-10:15","10:30-11:30","18:30-19:30","19:40-20:40"],"GP6":["08:00-09:00","09:15-10:15","10:30-11:30","18:30-19:30","19:40-20:40"]},
@@ -261,6 +279,8 @@ const OPEN = 8*60, CLOSE = 21*60, BUFFER = 30, LESSON = 60, STEP = 30;
 const TICKET_TRAVEL = 60, TICKET_MARGIN = 30, LEAD_HOURS = 24;
 // R1〜R6 は青葉台用でまだ使えない（2026-11-18）。中目黒は GP1〜GP6 だけで数える
 const TN_REFORMERS = ["GP1","GP2","GP3","GP4","GP5","GP6"];
+// 中目黒プライベート店（ライオン＝hacomono の PPラ/R1〜R5、DATA.tp）。2026-12-16
+const TP_REFORMERS = ["R1","R2","R3","R4","R5"];
 const toMin = s => { const [h,m] = s.split(":").map(Number); return h*60+m; };
 const fmt = m => `${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}`;
 // 前後に空ける時間：ほかのインストラクターの予約・個人の予定は30分、Ayalee 自分のレッスン同士は15分（2026-11-19 Ayalee）
@@ -278,7 +298,7 @@ const T = {
     title:"Ayalee レッスン空き枠", heroLabel:"バレルの上で体を伸ばす Ayalee",
     h1:"レッスン空き枠", cta:"空き時間を見る",
     lead:"STUDIO TOU 代官山・中目黒／Japanese・English OK",
-    storeLabel:"店舗", dateLabel:"日付", td:"代官山", tn:"中目黒",
+    storeLabel:"店舗", dateLabel:"日付", tp:"中目黒プライベート", td:"代官山", tn:"中目黒グループ",
     wd:["日","月","火","水","木","金","土"], today:"今日", open:"空きあり", full:"満",
     day:(m,d,w,st)=>`${m}/${d}（${w}）${st}`, startsAt:"開始できる時間",
     one:"スタート", range:"の間にスタート", left:n=>`残り${n}名`, none:"この日は空きがありません。ほかの日をお選びください。", soon:"ページからのお申し込みは24時間前までです。直前のご予約は LINE でご相談ください。",
@@ -289,7 +309,8 @@ const T = {
     s1:"上の空き時間をタップして、時間とメニューを選び「LINE で申し込む」を押してください。送る文は自動で入ります。",
     s2:"hacomono で<b>ご希望の店舗（代官山・中目黒）を選んで</b>チケットを購入してください。先に買っておくと、すぐに確定できます。",
     s3:"Ayalee から「ご予約確定」の LINE が届いたら完了です。", note2:"", ig:"",
-    semiP:"中目黒は2名のセミプライベートも（1人 ¥5,500・体験券なし・入会金別）",
+    privP:"中目黒プライベート店はリフォーマー5台・キャデラック・チェアがそろっています（おすすめ）",
+    semiP:"中目黒グループ店は2名のセミプライベートも（1人 ¥5,500・体験券なし・入会金別）",
     stale:(m,d)=>`空き情報が古くなっています（${m}/${d} 時点）。表示とちがうことがあるので、LINE でお問い合わせください。`,
     alt:"第2希望（あれば）", altNone:"なし", altKey:"第2希望",
     reqH:"この時間で申し込む", reqT:"開始時間", reqM:"メニュー", reqP:"チケットはもう買いました",
@@ -311,7 +332,7 @@ const T = {
     msg:o=>`【予約希望】${o.name||o.name2?`\nお名前：${[o.name,o.name2].filter(Boolean).join("、")}`:""}\nご利用：${o.who}\n店舗：${o.st}\n日時：${o.dt}${o.alt?`\n第2希望：${o.alt}`:""}\nメニュー：${o.menu}\nチケット：${o.ticket}${o.paid?`（${o.paid}）`:""}`,
     paidY:"購入済み", paidN:"これから購入", paidH:"持っている回数券",
     bookLine:"LINE で予約する", buy:"チケットを買う", copy:"コピー", copied:"コピーしました",
-    mapTd:"代官山の地図", mapTn:"中目黒の地図",
+    mapTp:"中目黒プライベート店の地図（青葉台1丁目29 ライオンズマンション中目黒211）", mapTd:"代官山の地図", mapTn:"中目黒グループ店の地図",
     intro:"舞台俳優で、BASI ピラティスのインストラクターです。はじめての方も、体がかたい方も大丈夫。終わったあと、自分の体がちょっと好きになれる60分にしましょう。",
     foot:"毎日 朝7時ごろ更新しています。表示のあとに埋まることもあるので、チケットの購入を確認した時点で確定します。埋まっていたら第2希望か別の時間をご案内します。"
   },
@@ -319,7 +340,7 @@ const T = {
     title:"Ayalee Pilates — Lesson availability", heroLabel:"Ayalee stretching on a Pilates barrel",
     h1:"Lesson availability", cta:"See open times",
     lead:"STUDIO TOU Daikanyama & Nakameguro / Japanese & English OK",
-    storeLabel:"Studio", dateLabel:"Date", td:"Daikanyama", tn:"Nakameguro",
+    storeLabel:"Studio", dateLabel:"Date", tp:"Nakameguro Private", td:"Daikanyama", tn:"Nakameguro Group",
     wd:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], today:"Today", open:"Open", full:"Full",
     day:(m,d,w,st)=>`${w} ${m}/${d} · ${st}`, startsAt:"Start times",
     one:"start", range:"start any time", left:n=>`${n} ${n===1?"spot":"spots"} left`, none:"No openings on this day. Please choose another day.", soon:"Online requests close 24 hours before. For last-minute bookings, please ask on LINE.",
@@ -331,7 +352,8 @@ const T = {
     s2:"Buy a ticket on hacomono. <b>Be sure to choose your studio (Daikanyama or Nakameguro).</b> If you buy it first, I can confirm right away.",
     s3:"When you get “Your booking is confirmed” from me on LINE, you’re all set.",
     note2:"No LINE? DM me on Instagram (@ayaka_leee). The ticket site is in Japanese — just ask if you get stuck.", ig:"DM on Instagram",
-    semiP:"Semi-private for 2 at Nakameguro (¥5,500 each, no trial, joining fee extra)",
+    privP:"Nakameguro Private has 5 reformers, a Cadillac and a chair (recommended)",
+    semiP:"Semi-private for 2 at Nakameguro Group (¥5,500 each, no trial, joining fee extra)",
     stale:(m,d)=>`This availability is out of date (as of ${m}/${d}). Times may have changed — please ask on LINE.`,
     alt:"Second choice (optional)", altNone:"None", altKey:"2nd choice",
     reqH:"Request this time", reqT:"Start time", reqM:"Menu", reqP:"I’ve already bought the ticket",
@@ -353,7 +375,7 @@ const T = {
     msg:o=>`[Booking request]${o.name||o.name2?`\nName: ${[o.name,o.name2].filter(Boolean).join(", ")}`:""}\nVisit: ${o.who}\nStudio: ${o.st}\nDate: ${o.dt}${o.alt?`\n2nd choice: ${o.alt}`:""}\nMenu: ${o.menu}\nTicket: ${o.ticket}${o.paid?` (${o.paid})`:""}`,
     paidY:"bought", paidN:"buying now", paidH:"pass I have",
     bookLine:"Book on LINE", buy:"Buy a ticket", copy:"Copy", copied:"Copied",
-    mapTd:"Map: Daikanyama", mapTn:"Map: Nakameguro",
+    mapTp:"Map: Nakameguro Private (青葉台1-29 ライオンズマンション中目黒 #211)", mapTd:"Map: Daikanyama", mapTn:"Map: Nakameguro Group",
     intro:"I’m a stage actor and a BASI Pilates instructor. First-timers and stiff bodies are very welcome. Let’s make it 60 minutes that leave you liking your body a little more.",
     foot:"Updated daily around 7:00 a.m. Times can fill up after an update; your booking is confirmed once I see your ticket. If it’s taken, I’ll offer your 2nd choice or another time."
   },
@@ -361,7 +383,7 @@ const T = {
     title:"Ayalee 普拉提 课程空位", heroLabel:"在普拉提桶上伸展的 Ayalee",
     h1:"课程空位", cta:"查看可约时间",
     lead:"STUDIO TOU 代官山・中目黑／可用日语、英语沟通",
-    storeLabel:"店铺", dateLabel:"日期", td:"代官山", tn:"中目黑",
+    storeLabel:"店铺", dateLabel:"日期", tp:"中目黑私教店", td:"代官山", tn:"中目黑团课店",
     wd:["日","一","二","三","四","五","六"], today:"今天", open:"有空位", full:"已满",
     day:(m,d,w,st)=>`${m}/${d}（周${w}）${st}`, startsAt:"可开始的时间",
     one:"开始", range:"之间开始", left:n=>`剩余${n}名`, none:"这一天已约满，请选择其他日期。", soon:"网页申请需提前 24 小时。临时预约请通过 LINE 咨询。",
@@ -373,7 +395,8 @@ const T = {
     s2:"请在 hacomono 上<b>选择您希望的店铺（代官山或中目黑）</b>并购买课程券。先购买的话可以马上确定。",
     s3:"收到 Ayalee 发来的「预约确定」LINE 就完成了。",
     note2:"没有 LINE 的话，可以在 Instagram（@ayaka_leee）私信我。购票页面是日文的，有不明白的地方随时问我。", ig:"Instagram 私信",
-    semiP:"中目黑店也有 2 人小班私教（每人 ¥5,500・无体验券・入会费另计）",
+    privP:"中目黑私教店有 5 台普拉提床、凯迪拉克和椅子（推荐）",
+    semiP:"中目黑团课店也有 2 人小班私教（每人 ¥5,500・无体验券・入会费另计）",
     stale:(m,d)=>`空位信息已过时（${m}/${d} 时点），可能与实际不同，请通过 LINE 咨询。`,
     alt:"第二希望（可选）", altNone:"无", altKey:"第二希望／第2希望",
     reqH:"申请这个时间", reqT:"开始时间", reqM:"课程", reqP:"我已经购买了课程券",
@@ -395,7 +418,7 @@ const T = {
     msg:o=>`【预约申请／予約希望】${o.name||o.name2?`\n姓名：${[o.name,o.name2].filter(Boolean).join("、")}`:""}\n次数／ご利用：${o.who}\n店铺：${o.st}\n日期：${o.dt}${o.alt?`\n第二希望／第2希望：${o.alt}`:""}\n课程：${o.menu}\n课程券：${o.ticket}${o.paid?`（${o.paid}）`:""}`,
     paidY:"已购买（購入済み）", paidN:"马上购买（これから購入）", paidH:"已有次数券（持っている回数券）",
     bookLine:"通过 LINE 预约", buy:"购买课程券", copy:"复制", copied:"已复制",
-    mapTd:"代官山店地图", mapTn:"中目黑店地图",
+    mapTp:"中目黑私教店地图（青葉台1丁目29 ライオンズマンション中目黒211）", mapTd:"代官山店地图", mapTn:"中目黑团课店地图",
     intro:"我是舞台演员，也是 BASI 普拉提教练。第一次上课、身体比较僵硬都没关系。让这60分钟结束时，你会更喜欢自己的身体一点。",
     foot:"每天早上约 7点更新。更新后也可能被约满，确认您购买课程券后预约即确定。如已约满，会为您安排第二希望或其他时间。"
   }
@@ -430,17 +453,17 @@ function startsFor(store, key){
     const blk = blockedMix(DATA.td[key] || [], mine).concat(me);
     ok = STARTS.filter(s => fits(blk, s));
   } else {
-    ok = STARTS.filter(s => fits(me, s) && tnLeft(key, s) > 0);
+    ok = STARTS.filter(s => fits(me, s) && tnLeft(key, s, store) > 0);
   }
   // 申し込みは開始の24時間前まで（2026-11-19 Ayalee）。それより近い枠は出さない
   { const [y,mo,da] = key.split("-").map(Number); ok = ok.filter(s => new Date(y, mo-1, da, 0, s).getTime() - Date.now() >= LEAD_HOURS*3600*1000); }
   return ok;
 }
 // 中目黒：その時刻に空いているリフォーマーの台数（＝入れる人数）
-function tnLeft(key, s){
-  const map = DATA.tn[key] || {};
+function tnLeft(key, s, st = store){
+  const map = (st === "tp" ? DATA.tp : DATA.tn)[key] || {};
   const mine = (DATA.me||{})[key] || [];
-  return TN_REFORMERS.filter(u => fits(blockedMix(map[u] || [], mine), s)).length;
+  return (st === "tp" ? TP_REFORMERS : TN_REFORMERS).filter(u => fits(blockedMix(map[u] || [], mine), s)).length;
 }
 // その日の最初の枠が24時間以内＝当日・翌日（一部が締め切り済み）。空きがなければここは「LINE でご相談ください」と出す
 function isSoon(key){ const [y,mo,da] = key.split("-").map(Number); return new Date(y, mo-1, da, 0, OPEN).getTime() - Date.now() < LEAD_HOURS*3600*1000; }
@@ -455,7 +478,7 @@ function bands(starts, key){
   return out;
 }
 
-let store = "td", selected = null;
+let store = "tp", selected = null;
 function render(){
   const keys = Object.keys(DATA[store]).sort().filter(k => k >= tKey);
   if (!selected || !keys.includes(selected)) selected = keys.find(k => startsFor(store,k).length) || keys[0];
@@ -576,7 +599,7 @@ function updateReq(){
   const ticket = !semi && first ? t.tTrial : base ? base + suffix : t.kHave;
   const feeNote = askFee || (first && semi) ? (fee === "new" ? t.feeNoteNew : fee === "rep" ? t.feeNoteRep : t.feeNoteNone) : "";
   document.getElementById("rq-tk").textContent = have ? t.haveNote : [semi ? t.tkSemi : first ? t.trialOnce : "", feeNote].filter(Boolean).join(" ");
-  document.getElementById("rq-path").innerHTML = `<span>${store === "tn" ? t.shopTn : t.shopTd}</span> → <span>${ticket}</span><br>${t.noNom}`;
+  document.getElementById("rq-path").innerHTML = `<span>${store === "td" ? t.shopTd : t.shopTn}</span> → <span>${ticket}</span><br>${t.noNom}`;
   const {m,d,w} = keyInfo(selected);
   const dt = lang === "en" ? `${t.wd[w]} ${m}/${d}, ${fmt(s)}–${fmt(s+LESSON)}` : `${m}/${d}（${WD[w]}）${fmt(s)}〜${fmt(s+LESSON)}`;
   const st = lang === "zh" ? `${t[store]}（${T.ja[store]}）` : t[store];
@@ -610,14 +633,16 @@ document.getElementById("copy").addEventListener("click", e => {
     .catch(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById("lid")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); });
 });
 
-try { const s = localStorage.getItem("store"); if (s === "td" || s === "tn") store = s; } catch(e){}
+try { const s = localStorage.getItem("store2"); if (s === "tp" || s === "td" || s === "tn") store = s; } catch(e){}
 function setStore(s){
   store = s; openBand = null;
+  document.getElementById("btn-tp").setAttribute("aria-pressed", s==="tp");
   document.getElementById("btn-td").setAttribute("aria-pressed", s==="td");
   document.getElementById("btn-tn").setAttribute("aria-pressed", s==="tn");
-  try { localStorage.setItem("store", s); } catch(e){}
+  try { localStorage.setItem("store2", s); } catch(e){}
   render();
 }
+document.getElementById("btn-tp").addEventListener("click", () => setStore("tp"));
 document.getElementById("btn-td").addEventListener("click", () => setStore("td"));
 document.getElementById("btn-tn").addEventListener("click", () => setStore("tn"));
 
@@ -631,6 +656,7 @@ function setLang(l){
   document.querySelectorAll("[data-i]").forEach(el => { const v = t[el.dataset.i]; if (el.hasAttribute("data-html")) el.innerHTML = v; else el.textContent = v; });
   document.querySelectorAll("[data-i=ig]").forEach(el => { el.hidden = !t.ig; });
   document.querySelectorAll("[data-ia]").forEach(el => el.setAttribute("aria-label", t[el.dataset.ia]));
+  document.getElementById("btn-tp").textContent = t.tp;
   document.getElementById("btn-td").textContent = t.td;
   document.getElementById("btn-tn").textContent = t.tn;
   document.getElementById("asof").textContent = t.asof(am, ad, tPart);
