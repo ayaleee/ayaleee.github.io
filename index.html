@@ -275,6 +275,8 @@ const DATA = {
 
 // 終日埋まりにする日（DATA の外。毎朝の自動更新では消えない）。2026-11-28＝押さえ、11/20 の結果で解除か確定
 const CLOSED_DAYS = [];
+// この時間だけ開ける日（DATA の外。自動更新では消えない）。その日の「終日」は無視して、from〜to に収まる枠だけ出す。2026-12-25 は締切の日で午後だけ（Ayalee 2026-12-16）
+const OPEN_ONLY = {"2026-12-25":["13:00","17:00"]};
 const OPEN = 8*60, CLOSE = 21*60, BUFFER = 30, LESSON = 60, STEP = 30;
 const TICKET_TRAVEL = 60, TICKET_MARGIN = 30, LEAD_HOURS = 24;
 // R1〜R6 は青葉台用でまだ使えない（2026-11-18）。中目黒は GP1〜GP6 だけで数える
@@ -436,10 +438,11 @@ const keyInfo = key => { const [y,m,d] = key.split("-").map(Number); const w = n
 function startsFor(store, key){
   if (CLOSED_DAYS.includes(key)) return [];
   const busyAll = (DATA.busy||{})[key] || [];
-  if (busyAll.includes("終日")) return [];
+  if (busyAll.includes("終日") && !OPEN_ONLY[key]) return [];
   // 🎟️ おでかけ予定（"T:HH:MM-HH:MM/移動分"。移動がなければ60分）。レッスンの30分前にはスタジオにいる決まり。
   // 前：レッスン終了は 開演−(移動+30) まで。後：最初のレッスンは 終演+移動+30 から。それが 18:00 までなら開ける、無理ならその日の残りは閉じる（2026-11-19 Ayalee）
-  const busy = busyAll.filter(r => !r.startsWith("T:"));
+  const win = OPEN_ONLY[key];
+  const busy = busyAll.filter(r => !r.startsWith("T:") && !(win && r === "終日"));
   const ticket = busyAll.filter(r => r.startsWith("T:")).map(r => {
     const [range, mv] = r.slice(2).split("/"), travel = mv ? +mv : TICKET_TRAVEL;
     const [a, b] = range.split("-").map(toMin), from = b + travel + TICKET_MARGIN;
@@ -455,6 +458,7 @@ function startsFor(store, key){
   } else {
     ok = STARTS.filter(s => fits(me, s) && tnLeft(key, s, store) > 0);
   }
+  if (win) ok = ok.filter(s => s >= toMin(win[0]) && s + LESSON <= toMin(win[1]));
   // 申し込みは開始の24時間前まで（2026-11-19 Ayalee）。それより近い枠は出さない
   { const [y,mo,da] = key.split("-").map(Number); ok = ok.filter(s => new Date(y, mo-1, da, 0, s).getTime() - Date.now() >= LEAD_HOURS*3600*1000); }
   return ok;
