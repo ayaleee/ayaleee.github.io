@@ -283,6 +283,8 @@ const DATA = {
 
 // 終日埋まりにする日（DATA の外。毎朝の自動更新では消えない）。2026-11-28＝押さえ、11/20 の結果で解除か確定
 const CLOSED_DAYS = ["2027-01-24"];
+// お休みの日（DATA の外。自動更新では書き換えない）。年内のレッスンは 12/28 まで（Ayalee 2026-12-28）
+const OFF_DAYS = ["2026-12-29","2026-12-30","2026-12-31"];
 // この時間だけ開ける日（DATA の外。自動更新では消えない）。その日の「終日」は無視して、from〜to に収まる枠だけ出す。2026-12-25 は締切の日で午後だけ（Ayalee 2026-12-16）
 const OPEN_ONLY = {"2026-12-25":["13:00","17:00"]};
 const OPEN = 8*60, CLOSE = 21*60, BUFFER = 30, LESSON = 60, STEP = 30;
@@ -444,7 +446,7 @@ const keyInfo = key => { const [y,m,d] = key.split("-").map(Number); const w = n
 
 // その日に始められる時刻の一覧
 function startsFor(store, key){
-  if (CLOSED_DAYS.includes(key)) return [];
+  if (CLOSED_DAYS.includes(key) || OFF_DAYS.includes(key)) return [];
   const busyAll = (DATA.busy||{})[key] || [];
   if (busyAll.includes("終日") && !OPEN_ONLY[key]) return [];
   // 🎟️ おでかけ予定（"T:HH:MM-HH:MM/移動分"。移動がなければ60分）。レッスンの30分前にはスタジオにいる決まり。
